@@ -1,1 +1,2 @@
 Gastos Q1: 30000
+Gastos Q3: 38000
